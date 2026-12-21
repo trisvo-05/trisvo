@@ -1,0 +1,110 @@
+:root {
+	--font-sans: 'Google Sans Flex Variable', 'Inter Variable', system-ui, -apple-system, sans-serif;
+	--font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+}
+
+*,
+::before,
+::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	border: 0 solid;
+}
+
+html {
+	line-height: 1.5;
+	-webkit-text-size-adjust: 100%;
+	overscroll-behavior-y: none;
+}
+
+html,
+body {
+	overflow-x: clip;
+}
+
+body {
+	background: #050508;
+	color: #f2eeea;
+	font-family: var(--font-sans);
+	font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+ol,
+ul,
+menu {
+	list-style: none;
+}
+
+a {
+	color: inherit;
+	text-decoration: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+	font: inherit;
+	letter-spacing: inherit;
+	color: inherit;
+	background-color: transparent;
+}
+
+img,
+svg,
+video,
+canvas {
+	display: block;
+}
+
+img,
+video {
+	max-width: 100%;
+	height: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-size: inherit;
+	font-weight: inherit;
+}
+
+b,
+strong {
+	font-weight: bolder;
+}
+
+.pixel-card {
+	background: #f2eeea;
+	clip-path: polygon(
+		0 8px,
+		4px 8px,
+		4px 4px,
+		8px 4px,
+		8px 0,
+		calc(100% - 8px) 0,
+		calc(100% - 8px) 4px,
+		calc(100% - 4px) 4px,
+		calc(100% - 4px) 8px,
+		100% 8px,
+		100% calc(100% - 8px),
+		calc(100% - 4px) calc(100% - 8px),
+		calc(100% - 4px) calc(100% - 4px),
+		calc(100% - 8px) calc(100% - 4px),
+		calc(100% - 8px) 100%,
+		8px 100%,
+		8px calc(100% - 4px),
+		4px calc(100% - 4px),
+		4px calc(100% - 8px),
+		0 calc(100% - 8px)
+	);
+}
+
+.fonts-pending :is(.rise, .fade, .strip) {
+	animation-play-state: paused;
+}

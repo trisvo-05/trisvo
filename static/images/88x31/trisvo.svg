@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31">
+	<rect width="88" height="31" fill="#09090d" />
+	<rect x="1" y="1" width="86" height="29" fill="none" stroke="#55c58a" />
+	<path d="M7 8h16v3h-6v12h-4V11H7z" fill="#f2eeea" />
+	<path d="m18 13 3 10h3l3-10h-3l-1.5 5-1.5-5z" fill="#55c58a" />
+	<text x="31" y="14" fill="#f2eeea" font-family="monospace" font-size="8" font-weight="700">TRISVO</text>
+	<text x="31" y="23" fill="#55c58a" font-family="monospace" font-size="7">.DEV</text>
+</svg>

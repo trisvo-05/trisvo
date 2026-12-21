@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+	<title>TrisVo</title>
+	<rect width="128" height="128" rx="24" fill="#09090d" />
+	<path d="M15 15h98v98H15z" fill="none" stroke="#55c58a" stroke-width="4" />
+	<path d="M30 39h68v10H72v43H57V49H30z" fill="#f2eeea" />
+	<path d="m75 58 12 34h11l12-34h-12l-5 18-5-18z" fill="#55c58a" />
+</svg>
